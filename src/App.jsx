@@ -20,7 +20,7 @@ function App() {
 
   return (
     <>
-    <ContactForm addContact={addContact}/>
+    <ContactForm addContact={addContact} contacts={contacts} />
     <ContactList contacts={contacts} deleteContact={deleteContact}/> 
   <Wrokbook/>
          
